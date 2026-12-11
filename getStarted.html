@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Get Started — Online Veterinary Care | LHASA®</title>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="vet-start-page">
+<div class="announcement">
+    ONLINE VETERINARY CARE, MADE EASIER. MEET LHASA® ↗
+</div>
+<header class="header">
+<button class="menu-trigger">☰ MENU</button>
+<a class="logo" href="index.html">LHASA<span>®</span></a>
+<nav class="header-links">
+<a href="ourProcess.html">OUR PROCESS</a>
+<a href="about.html">OUR STORY</a>
+<a href="treat.html">TREAT</a>
+<a href="insurance.html">INSURANCE</a>
+<a href="pharmacy.html">PHARMACY</a>
+
+<a aria-label="Account" class="account-trigger" href="account.html"><img alt="Account" class="pfpIcon" src="images/petPFP.png"/></a>
+</nav>
+</header>
+<div class="menu-overlay">
+<div class="menu-top">
+<a class="logo" href="index.html">LHASA<span>®</span></a>
+<button class="menu-close">CLOSE ✕</button>
+</div>
+<div class="menu-content">
+<nav class="menu-main">
+<a href="pharmacy.html">SHOP ALL</a>
+<a href="pharmacy.html">MEDICINE</a>
+<a href="dog-nutrition.html">NUTRITION</a>
+<a href="dog-dental-care.html">DENTAL CARE</a>
+<a href="dog-test-kits.html">TEST KITS</a>
+<a href="membership.html">MEMBERSHIP</a>
+</nav>
+<div class="menu-side">
+<p>EXPLORE LHASA</p>
+<a href="about.html">OUR STORY</a>
+<a href="faq.html">FAQ</a>
+<a href="contact.html">CONTACT</a>
+<a href="resources.html">PET RESOURCES</a>
+<a href="account.html">ACCOUNT ↗</a>
+</div>
+</div>
+</div>
+<main>
+<section class="vet-start-hero">
+<div class="vet-start-hero-copy">
+<p class="vet-start-kicker">01 / START A VIRTUAL VET CONSULTATION</p>
+<h1>LET'S TALK<br/>ABOUT YOUR<br/><span>BEST FRIEND.</span></h1>
+<p class="vet-start-lede">Tell us a little about your pet and what's going on. We'll use these details to help start a conversation with a veterinary professional.</p>
+</div>
+<div class="vet-start-hero-image">
+<img alt="Pet receiving care at home" src="images/petOwner.jpg"/>
+<span>GOOD CARE STARTS WITH A CONVERSATION.</span>
+</div>
+</section>
+<section class="vet-start-intro">
+<p>02 / TELL US WHAT YOU NEED</p>
+<h2>A LITTLE ABOUT THEM.<br/>A LOT ABOUT THEIR CARE<span>.</span></h2>
+<p>Share the basics below. You can include the concerns you'd like to discuss and the best way to reach you.</p>
+</section>
+<section class="vet-request-section">
+<div class="vet-request-aside">
+<p class="vet-start-kicker">YOUR ONLINE VET VISIT</p>
+<h2>Care that<br/>starts with<br/><em>listening.</em></h2>
+<p>Whether you have a question about a new symptom or want guidance on an ongoing concern, start by telling us what your pet is experiencing.</p>
+<div class="vet-request-note">
+<strong>PLEASE NOTE</strong>
+<p>This form is for non-emergency care requests. If your pet is having trouble breathing, has collapsed, is having a seizure, has severe bleeding, or may have eaten something toxic, contact an emergency veterinary hospital immediately.</p>
+</div>
+</div>
+<form class="vet-request-form">
+<div class="vet-form-heading">
+<span>CONSULTATION REQUEST</span>
+<span>01 — 05</span>
+</div>
+<div class="vet-form-grid">
+<div class="vet-field">
+<label for="ownerName">YOUR NAME *</label>
+<input id="ownerName" name="ownerName" placeholder="Full name" required="" type="text"/>
+</div>
+<div class="vet-field">
+<label for="ownerEmail">EMAIL ADDRESS *</label>
+<input id="ownerEmail" name="ownerEmail" placeholder="you@example.com" required="" type="email"/>
+</div>
+<div class="vet-field">
+<label for="ownerPhone">PHONE NUMBER</label>
+<input id="ownerPhone" name="ownerPhone" placeholder="(555) 555-5555" type="tel"/>
+</div>
+<div class="vet-field">
+<label for="petName">PET'S NAME *</label>
+<input id="petName" name="petName" placeholder="Your pet's name" required="" type="text"/>
+</div>
+<div class="vet-field">
+<label for="petType">WHAT KIND OF PET? *</label>
+<select id="petType" name="petType" required="">
+<option value="">Select your pet</option>
+<option>Dog</option>
+<option>Cat</option>
+<option>Other</option>
+</select>
+</div>
+<div class="vet-field">
+<label for="petAge">PET'S AGE</label>
+<input id="petAge" name="petAge" placeholder="e.g. 4 years" type="text"/>
+</div>
+<div class="vet-field vet-field-full">
+<label for="concern">WHAT WOULD YOU LIKE TO DISCUSS? *</label>
+<select id="concern" name="concern" required="">
+<option value="">Choose a concern</option>
+<option>Skin, itching &amp; allergies</option>
+<option>Digestive concerns</option>
+<option>Ear or eye concerns</option>
+<option>Anxiety or behavior</option>
+<option>Nutrition &amp; wellness</option>
+<option>Medication question</option>
+<option>Something else</option>
+</select>
+</div>
+<div class="vet-field vet-field-full">
+<label for="symptoms">TELL US A LITTLE MORE *</label>
+<textarea id="symptoms" name="symptoms" placeholder="What have you noticed? When did it start? Include anything you think would help the veterinary team understand your concern." required="" rows="6"></textarea>
+</div>
+<div class="vet-field vet-field-full">
+<label for="availability">WHEN IS A GOOD TIME TO REACH YOU?</label>
+<select id="availability" name="availability">
+<option value="">Select your preference</option>
+<option>Morning</option>
+<option>Afternoon</option>
+<option>Evening</option>
+<option>Anytime</option>
+</select>
+</div>
+</div>
+<label class="vet-form-consent">
+<input required="" type="checkbox"/>
+<span>I agree to be contacted about this veterinary care request. I understand this form is not monitored for emergencies.</span>
+</label>
+<button class="vet-submit-button" type="submit">CONTINUE WITH MY REQUEST <span>↗</span></button>
+<p class="vet-form-footnote">Please do not include payment details or other sensitive personal information. This website demo does not transmit requests until a secure veterinary intake service is connected.</p>
+<p aria-live="polite" class="vet-form-status" role="status"></p>
+</form>
+</section>
+<section class="vet-start-bottom">
+<p>LHASA® / BETTER CARE. HAPPIER PETS.</p>
+<h2>YOU KNOW THEM<br/>BETTER THAN ANYONE<span>.</span></h2>
+<p>We're here to help you take the next step with confidence.</p>
+<a href="ourProcess.html">SEE HOW ONLINE CARE WORKS ↗</a>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="footer">
+<div class="footer-top">
+<a class="footer-logo" href="index.html">LHASA®</a>
+<p>BETTER CARE. HAPPIER PETS.</p>
+</div>
+<div class="footer-columns">
+<div>
+<h4>VETERINARY CARE</h4>
+<a href="ourProcess.html">How It Works</a>
+<a href="treat.html">Conditions We Help With</a>
+<a href="membership.html">Membership</a>
+</div>
+<div>
+<h4>PHARMACY</h4>
+<a href="pharmacy.html">Browse Pharmacy</a>
+<a href="dog-test-kits.html">Test Kits</a>
+</div>
+<div>
+<h4>SUPPORT</h4>
+<a href="faq.html">FAQs</a>
+<a href="contact.html">Contact</a>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© LHASA STUDIO 2026</span>
+<span>UNITED STATES / USD</span>
+<span>ALL RIGHTS RESERVED.</span>
+</div>
+</footer>
+<div class="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
